@@ -1,7 +1,15 @@
 +++
 name = "Blue mug"
 price = "24.00"
+status = "available"
 order = 1
 +++
 
-Hand-thrown stoneware, 350 ml. **Dishwasher safe.**
+A stoneware mug for a large coffee.
+
+## Details
+
+- Holds 350 ml
+- Dishwasher safe
+
+It goes well with the [striped towel](/striped-towel).
