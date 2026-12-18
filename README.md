@@ -15,6 +15,8 @@ You can edit everything on your git platform's website. If Cloudflare is connect
 | Add a product | Add a folder to `products/` with a `product.md` file. The folder name becomes the product's address. |
 | Add pictures | Upload JPEG or PNG files to the product's folder. `main.png` or `main.jpg` is shown first. |
 | Mark a product as sold | Set `status = "sold"` in its `product.md` |
+| Change a page, such as About | Edit its file in `pages/` |
+| Add a page | Add a file such as `shipping_and_returns.md` to `pages/`. The menu shows it as "Shipping and returns". |
 
 A product file looks like this:
 
@@ -28,6 +30,11 @@ Hand-thrown stoneware, 350 ml.
 ```
 
 The [product file guide](https://github.com/humanesky/microshopic#product-files) lists all the settings.
+
+## Before you start selling
+
+- Replace the example texts in `pages/`. Every shop needs `about.md`, `privacy.md` and `terms.md`. What they have to say depends on where you sell.
+- Decide whether customers can pay in their own currency. Stripe can convert your prices on its payment page, at an exchange rate that includes a fee of 2-4%. You can turn this on or off in [Stripe's settings](https://dashboard.stripe.com/settings/adaptive-pricing).
 
 ## If something is wrong
 
