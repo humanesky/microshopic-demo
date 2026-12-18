@@ -2,7 +2,7 @@
 
 This repo is your shop. Edit the files here, and the shop follows. It runs on [Microshopic](https://github.com/humanesky/microshopic) and Cloudflare, with payments through Stripe Checkout.
 
-> **Microshopic is in early development.** You can show products, but there is no cart or checkout yet.
+> **Microshopic is in early development.** Use a Stripe sandbox key for now, so no real money is involved.
 
 ## Change your shop
 
@@ -10,7 +10,7 @@ You can edit everything on your git platform's website. If Cloudflare is connect
 
 | To | Do this |
 |---|---|
-| Change the shop's name or currency | Edit `shop.toml` |
+| Change the shop's name, currency or shipping prices | Edit `shop.toml` |
 | Change a product | Edit its `product.md` in `products/` |
 | Add a product | Add a folder to `products/` with a `product.md` file. The folder name becomes the product's address. |
 | Add pictures | Upload JPEG or PNG files to the product's folder. `main.png` or `main.jpg` is shown first. |
@@ -35,6 +35,6 @@ A mistake in a file stops the update, and your live shop stays as it was. The er
 
 ## Keep your Stripe key out of this repo
 
-Store the key only in Cloudflare, as a secret named `STRIPE_SECRET_KEY`. If a key ever ends up in a file here, replace it in Stripe. Deleting the file isn't enough, because the repo keeps its history.
+Store the key only in Cloudflare, as a secret named `STRIPE_SECRET_KEY`: open your Worker, then **Settings > Variables and Secrets**. If a key ever ends up in a file here, replace it in Stripe. Deleting the file isn't enough, because the repo keeps its history.
 
 We recommend making this repo private. In a public one, anyone can see hidden products, old prices and any location data in your original photos.

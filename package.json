@@ -7,7 +7,7 @@
     "deploy": "wrangler deploy"
   },
   "dependencies": {
-    "microshopic": "file:vendor/microshopic-0.0.2.tgz",
+    "microshopic": "file:vendor/microshopic-0.0.3.tgz",
     "wrangler": "4.176.0"
   },
   "cloudflare": {
