@@ -36,6 +36,15 @@ The [product file guide](https://github.com/humanesky/microshopic#product-files)
 - Replace the example texts in `pages/`. Every shop needs `about.md`, `privacy.md` and `terms.md`. What they have to say depends on where you sell.
 - Decide whether customers can pay in their own currency. Stripe can convert your prices on its payment page, at an exchange rate that includes a fee of 2-4%. You can turn this on or off in [Stripe's settings](https://dashboard.stripe.com/settings/adaptive-pricing).
 
+## Update Microshopic
+
+Your shop stays on the version in `package.json` until you change it.
+
+- **On GitHub**, Dependabot opens a pull request when there is a new version. If its check passes, merge it.
+- **Anywhere else**, run `npm install --save-exact microshopic@latest` and commit the result.
+
+To undo an update, revert that commit.
+
 ## If something is wrong
 
 A mistake in a file stops the update, and your live shop stays as it was. The error names the file and the line, and explains how to fix it. Look for it in the Cloudflare build log or, on GitHub, in the **Actions** tab.
