@@ -2,7 +2,7 @@
 
 This repo is your shop. Edit the files here, and the shop follows. It runs on [Microshopic](https://github.com/humanesky/microshopic) and Cloudflare, with payments through Stripe Checkout.
 
-> **Microshopic is in early development.** The shop page is a placeholder and checkout doesn't work yet.
+> **Microshopic is in early development.** You can show products, but there is no cart or checkout yet.
 
 ## Change your shop
 
