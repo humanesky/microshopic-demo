@@ -5,4 +5,4 @@ status = "sold"
 order = 3
 +++
 
-The last one has been sold. To mark a product as sold, set `status = "sold"` in its `product.md`.
+The same shape as the [blue mug](/blue-mug), with a warm rust glaze.
