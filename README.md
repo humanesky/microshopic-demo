@@ -1,32 +1,40 @@
-# Microshopic demo
+# My shop
 
-A demo shop for [Microshopic](https://github.com/humanesky/microshopic), a tiny open-source shop for Cloudflare with Stripe Checkout.
+This repo is your shop. Edit the files here, and the shop follows. It runs on [Microshopic](https://github.com/humanesky/microshopic) and Cloudflare, with payments through Stripe Checkout.
 
-> **Status: early test.** The page is a placeholder and checkout isn't built yet. `vendor/` holds a test build of Microshopic for Linux, until there is an npm package.
+> **Microshopic is in early development.** The shop page is a placeholder and checkout doesn't work yet.
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/humanesky/microshopic-demo)
+## Change your shop
 
-Nothing here is for sale. The demo uses a Stripe sandbox, so no real payments are possible.
+You can edit everything on your git platform's website. If Cloudflare is connected to this repo, each change you commit to the main branch goes live by itself.
 
-## Edit the shop
+| To | Do this |
+|---|---|
+| Change the shop's name or currency | Edit `shop.toml` |
+| Change a product | Edit its `product.md` in `products/` |
+| Add a product | Add a folder to `products/` with a `product.md` file. The folder name becomes the product's address. |
+| Add pictures | Upload JPEG or PNG files to the product's folder. `main.png` or `main.jpg` is shown first. |
+| Mark a product as sold | Set `status = "sold"` in its `product.md` |
 
-- `shop.toml` has the shop's name and currency.
-- `products/` has one folder per product, with its text and pictures.
+A product file looks like this:
 
-The [product file guide](https://github.com/humanesky/microshopic#product-files) explains the settings.
+```markdown
++++
+name = "Blue mug"
+price = "24.00"
++++
+
+Hand-thrown stoneware, 350 ml.
+```
+
+The [product file guide](https://github.com/humanesky/microshopic#product-files) lists all the settings.
+
+## If something is wrong
+
+A mistake in a file stops the update, and your live shop stays as it was. The error names the file and the line, and explains how to fix it. Look for it in the Cloudflare build log or, on GitHub, in the **Actions** tab.
 
 ## Keep your Stripe key out of this repo
 
-Anyone can read a public repo, including its history. Store the key as a Cloudflare secret named `STRIPE_SECRET_KEY`, never in a file here. If a key ever ends up in a commit, replace it in Stripe, because deleting the file isn't enough.
+Store the key only in Cloudflare, as a secret named `STRIPE_SECRET_KEY`. If a key ever ends up in a file here, replace it in Stripe. Deleting the file isn't enough, because the repo keeps its history.
 
-## Run it on Linux
-
-```sh
-npm ci
-npm run build
-npx wrangler dev
-```
-
-## License
-
-[MIT](LICENSE)
+We recommend making this repo private. In a public one, anyone can see hidden products, old prices and any location data in your original photos.
