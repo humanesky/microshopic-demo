@@ -9,6 +9,8 @@
     // Without this, browsers that submit the cart would get the "Page not found" page.
     "run_worker_first": ["/checkout", "/webhook"]
   },
+  // Old versions of the demo shouldn't stay reachable at their own addresses.
+  "preview_urls": false,
   // Keeps errors, such as a wrong Stripe key, in the Worker's logs in Cloudflare.
   "observability": { "enabled": true }
 }
