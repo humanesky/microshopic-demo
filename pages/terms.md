@@ -1,19 +1,5 @@
-# Terms of sale
+# Terms
 
-**This is an example, not legal advice.** Replace it with your own text before you start selling. What you have to include depends on where you sell.
+This is a demo shop. Nothing here is for sale, and completing the checkout doesn't create an order.
 
-## Who you buy from
-
-Your name or company, address and contact details.
-
-## Prices and payment
-
-The currency, whether prices include tax, and when customers pay.
-
-## Delivery
-
-Where you ship, what it costs and how long it takes.
-
-## Returns and refunds
-
-How long customers have to return a product, who pays for sending it back, and when they get their money.
+Payments run in Stripe's test mode. No money is taken, and real cards don't work.
