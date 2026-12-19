@@ -1,5 +1,6 @@
 name = "Microshopic demo"
 currency = "USD"
+tax = "included"
 
 [shipping]
 US = "5.00"
