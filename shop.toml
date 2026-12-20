@@ -1,7 +1,8 @@
-name = "My shop"
+name = "Microshopic demo"
 currency = "USD"
 tax = "included"
-theme = "default"
+theme = "paper"
+homepage = "https://microshopic.com"
 
 [shipping]
 US = "5.00"

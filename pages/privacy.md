@@ -1,8 +1,6 @@
 # Privacy
 
-**This is an example, not legal advice.** Replace it with your own text before you start selling.
+This is a demo shop, so please don't enter your real details at checkout.
 
 - **Your cart** is stored only in your browser.
-- **Your name, address and payment details** are collected by [Stripe](https://stripe.com/privacy) when you pay. We use your name and address to send your order.
-
-Say here how long you keep this data, and how customers can ask you to show, correct or delete it.
+- **What you enter at checkout** goes to [Stripe](https://stripe.com/privacy), in test mode. Nothing is sent to you, so made-up details are fine.

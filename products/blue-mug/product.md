@@ -5,9 +5,11 @@ status = "available"
 order = 1
 +++
 
-This is an example product. Change it, or delete its folder when you've added your own.
+A stoneware mug for a large coffee.
 
 ## Details
 
 - Holds 350 ml
-- **Dishwasher safe**
+- Dishwasher safe
+
+It goes well with the [striped towel](/striped-towel).
