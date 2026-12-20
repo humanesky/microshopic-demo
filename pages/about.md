@@ -1,3 +1,7 @@
 # About this shop
 
-**This is an example.** Replace it with your own text. Say who you are, what you make, and how customers can contact you, for example by [email](mailto:hello@example.com).
+This is a demo of [Microshopic](https://microshopic.com), a tiny open-source shop. The products aren't real, and nothing will be sent to you.
+
+You can try the whole checkout. It runs in Stripe's test mode, so no money is involved. Pay with the test card `4242 4242 4242 4242`, any future expiry date and any CVC. **Don't enter a real card.**
+
+Want a shop like this? [Start here](https://microshopic.com/docs/start).
