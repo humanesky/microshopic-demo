@@ -1,0 +1,9 @@
+name = "My shop"
+currency = "USD"
+tax = "included"
+theme = "default"
+
+[shipping]
+US = "5.00"
+CA = "6.00"
+OTHER = "15.00"
